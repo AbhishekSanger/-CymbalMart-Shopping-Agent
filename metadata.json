@@ -1,0 +1,6 @@
+{
+  "name": "Confetti",
+  "description": "Offline party planner and shopping agent powered by a rich built-in party catalog, smart budget optimizer, and aisle-grouped shopping checklist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

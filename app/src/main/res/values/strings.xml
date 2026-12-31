@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Confetti</string>
+    <string name="agent_subtitle">Local Catalog Agent</string>
+    <string name="nav_agent">Agent</string>
+    <string name="nav_plan">Plan</string>
+    <string name="nav_catalog">Catalog</string>
+    <string name="nav_cart">Cart</string>
+    <string name="hero_cd">Styled sunlit rooftop party table with citrus mocktails and candles</string>
+    <string name="theme_tropical_cd">Tropical garden fiesta table setup</string>
+    <string name="theme_cozy_cd">Cozy candlelight dinner and cheese board</string>
+    <string name="theme_birthday_cd">Birthday dessert table with confetti cake and balloons</string>
+    <string name="agent_input_placeholder">Ask me to plan, swap, or cut costs…</string>
+    <string name="send_message_cd">Send message to shopping agent</string>
+    <string name="add_bundle">Add All to Cart</string>
+    <string name="added_to_cart">Added to cart</string>
+    <string name="share_list">Share List</string>
+    <string name="clear_cart">Clear Cart</string>
+    <string name="empty_cart_title">Your party cart is empty</string>
+    <string name="empty_cart_subtitle">Ask the Agent to build a complete list for your guests and budget, or browse the catalog to hand-pick items.</string>
+    <string name="empty_catalog_title">No matching party items</string>
+    <string name="empty_catalog_subtitle">Try clearing a dietary filter or searching for another item like balloons, mocktails, or plates.</string>
+</resources>
